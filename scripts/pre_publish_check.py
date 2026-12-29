@@ -31,7 +31,7 @@ BUILTIN_RULES: list[tuple[str, str, re.Pattern[str]]] = [
     (
         "LOCAL_USER_PATH",
         "Hardcoded local user directory path",
-        re.compile(r"(?i)([A-Z]:[\\/]+Users[\\/]+[^\\/\s\"'`]+|/(?:Users|home)/[^/\s\"'`]+)"),
+        re.compile(r"(?i)([A-Z]:[\\/]+Users[\\/]+(?![<\{\.])[^\\/\s\"'`<>]+|/(?:Users|home)/(?![<\{\.])[^/\s\"'`<>]+)"),
     ),
     (
         "GENERIC_SECRET",
@@ -68,7 +68,7 @@ BUILTIN_RULES: list[tuple[str, str, re.Pattern[str]]] = [
     ),
 ]
 
-# Custom SAP Z*/Y* technical names (e.g., ZMM_001, ZTFI_DATA, Y_REPORT_01), allowing ZDEMO_* / YDEMO_*
+# Custom SAP Z*/Y* technical names (e.g., ZDEMO_001), flagging non-demo Z*/Y* prefixes
 SAP_CUSTOM_OBJ_RE = re.compile(r"\b([ZY][A-Z0-9]{1,4}_[A-Z0-9_]{2,})\b")
 ALLOWED_SAP_PREFIXES = ("ZDEMO_", "YDEMO_", "Z_EXAMPLE_", "Y_EXAMPLE_")
 
