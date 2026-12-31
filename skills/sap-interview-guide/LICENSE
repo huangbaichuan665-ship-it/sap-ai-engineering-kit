@@ -1,0 +1,35 @@
+# Bill 非商业使用许可 v1.0
+
+Bill Non-Commercial License v1.0 · Source available for non-commercial use
+
+原作者 Bill ｜ https://github.com/huangbaichuan665-ship-it/sap-ai-engineering-kit
+
+本许可适用于本仓库的 skills/、examples/、tests/ 及新版说明中的新增内容。
+仓库根目录的 .gitignore 和 scripts/ 下的发布检查工具沿用 MIT 许可，原文见根目录下的 scripts/LICENSE。
+下列条款以中文为准。
+
+Personal non-commercial study, non-commercial teaching and non-commercial
+research only. Retain the attribution, source link, license and any change
+notices. Paid consulting, internal business use and resale require prior
+written permission from Bill. Previously MIT-licensed material remains MIT.
+The Chinese terms below govern.
+
+Copyright © 2026 Bill。保留未明确授予的权利。
+
+## 适用范围
+
+本许可只适用于原作者 Bill 明确标注采用本许可的 Skill、脚本、说明文档和示例，以下统称“本作品”。既有 MIT 许可材料继续适用 MIT 许可。第三方软件、依赖和引用材料按各自许可使用。本文不改变先前版本已授予的权利。
+
+## 可以做什么
+
+仅为个人非商业学习、非商业教学或非商业研究，你可以免费阅读、下载、运行、复制和修改本作品。在上述教学或研究活动中，可向参与者提供必要副本。请在副本和修改版中保留 Bill 的原作者署名、版权声明、原仓库链接和本许可全文，并清楚标明你所做的修改。不得暗示 Bill 认可或担保修改版。
+
+## 哪些用途需要单独授权
+
+收费咨询、客户项目交付、企业内部业务使用、收费培训、转售、打包销售、代为部署或托管收费服务等用途，均须事先取得 Bill 的书面授权。即使不单独收取软件费用、仅供公司内部使用或已经修改过代码，也适用此要求。不得将本作品或其修改版用于规避上述限制。
+
+除上述明确许可、适用法律或平台条款另有规定外，其他使用与再分发均需另获书面授权。GitHub 服务条款允许的站内查看和派生仓库（Fork）不受本条限制。公开可见或能够 Fork 不代表已取得商业使用许可。
+
+## 责任与联系
+
+本作品按现状提供。在适用法律允许的范围内，作者不提供准确性、适用性或无故障运行保证。请自行复核输出，使用虚构资料练习，勿提交保密信息。需要其他授权时，可在原仓库发起仅含用途概述的 Issue，另行商定书面许可。提交申请或未收到回复均不代表授权。

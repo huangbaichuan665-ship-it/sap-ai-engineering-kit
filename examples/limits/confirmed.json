@@ -1,0 +1,51 @@
+{
+  "id": "R1",
+  "revision": "V2",
+  "topic": "每次提交练习卡的张数",
+  "respondent": "课堂主持人",
+  "notes": [
+    {
+      "id": "S1",
+      "quote": "学员提交练习卡，按张计，一次别交太多。",
+      "confirmed": true,
+      "answers": {
+        "actor": "学员",
+        "action": "提交练习卡",
+        "unit": "张"
+      }
+    },
+    {
+      "id": "S2",
+      "quote": "只收整数张，最少 1 张，最多 3 张。两个端点都能交。",
+      "confirmed": true,
+      "answers": {
+        "minimum": 1,
+        "maximum": 3
+      }
+    },
+    {
+      "id": "S3",
+      "quote": "符合要求就显示已接收。",
+      "confirmed": true,
+      "answers": {
+        "inside": "显示已接收"
+      }
+    },
+    {
+      "id": "S4",
+      "quote": "整数张数过大或过小时，提示张数超出范围。",
+      "confirmed": true,
+      "answers": {
+        "outside": "提示张数超出范围"
+      }
+    },
+    {
+      "id": "S5",
+      "quote": "空白、小数或文字都提示请填整数。",
+      "confirmed": true,
+      "answers": {
+        "invalid": "提示请填整数"
+      }
+    }
+  ]
+}

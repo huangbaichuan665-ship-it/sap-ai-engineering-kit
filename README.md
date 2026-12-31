@@ -1,13 +1,26 @@
 # SAP AI Engineering Kit · Bill 的 SAP 咨询练习
 
-这里有两组练习，能帮你回答 SAP 咨询现场常见的两个问题。**流程图里的这条线从哪来？报表里的这个数为什么多了一个？**
+做 SAP 咨询时，怎么把一句模糊的要求问清楚、画出流程、查明数字为什么不对？Bill 用三组虚构练习，带你从原话一步步查到可以验证的结果。
 
 | 从哪开始 | 能动手做什么 |
 | --- | --- |
+| [访谈、功能规格与测试设计](examples/limits/README.md) | 把“别交太多”问到能写成规则，再检查有没有漏测正好到上限的情形 |
 | [调研纪要与流程图](examples/output/review.drawio) | 按本页下方的示例，把三行纪要整理成有原文依据的可编辑泳道图 |
 | [报表排查与变更验收](examples/counting/README.md) | 用两张虚构练习卡，查清为什么数出 3，保留原稿并验证修改 |
 
 **原作者 Bill**　仅供个人非商业学习、非商业教学和非商业研究。收费咨询、公司内部业务使用及转售等用途须事先取得书面授权。详见[许可](LICENSE)。
+
+## “最多三张”，正好三张该不该收？
+
+只试两张和四张，分不出“少于三张”和“最多三张”。三个 Skill 帮你追到原话，找到最能说明差别的测试。
+
+![虚构练习卡的访谈、规格和八条用例](examples/limits/lesson.svg)
+
+1. [sap-interview-guide · 调研访谈](skills/sap-interview-guide/SKILL.md)　找出还需追问的地方，有冲突就列出两条原话的编号。
+2. [sap-fs-design-agent · 功能规格](skills/sap-fs-design-agent/SKILL.md)　根据答复生成草稿，检查上下限有没有被改、异常处理有没有漏。
+3. [sap-test-management · 测试设计](skills/sap-test-management/SKILL.md)　列出允许、越界和无效输入的预期，指出漏测的具体编号。
+
+[用一分钟试一遍，再故意删掉“正好三张”](examples/limits/README.md)。练习只做离线设计和复核，未连接 SAP，八条用例均未执行。
 
 ## 报表多算了一张卡，怎么查？
 
@@ -90,7 +103,7 @@ python -B skills/ai-drawio/scripts/render_model.py examples/process.json example
 
 ## License and attribution
 
-**Bill · Source available for non-commercial use only.** Five SAP consulting practice skills cover workshop notes, editable diagrams, offline report analysis, a proposed ABAP change and acceptance review. Paid consulting, internal business use and resale require prior written permission.
+**Bill · Source available for non-commercial use only.** Eight SAP consulting practice skills cover interviews, functional specifications, test design, workshop notes, editable diagrams, offline report analysis, a proposed ABAP change and acceptance review. Paid consulting, internal business use and resale require prior written permission.
 
 本次发布的 Skill、示例、测试和新增说明采用 [Bill 非商业使用许可](LICENSE)。原发布检查工具及根目录的 `.gitignore` 适用 [MIT 许可](scripts/LICENSE)。旧版已经授予的 MIT 权利保持不变。可通过 [Issues](https://github.com/huangbaichuan665-ship-it/sap-ai-engineering-kit/issues) 询问授权，请勿附上任何公司资料。
 

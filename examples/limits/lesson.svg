@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <title>从一句模糊的要求到八条待测用例</title>
+  <rect width="1000" height="440" rx="16" fill="#F3F7F6"/>
+  <rect width="1000" height="95" rx="16" fill="#123549"/>
+  <rect y="72" width="1000" height="23" fill="#123549"/>
+  <text x="34" y="35" font-size="15" fill="#9DE2D7" font-weight="bold">SAP   /   顾问课堂　　虚构练习</text>
+  <text x="34" y="73" font-size="28" fill="#FFFFFF" font-weight="bold">“每次别交太多”到底是几张？</text>
+  <text x="962" y="68" font-size="17" text-anchor="end" fill="#E5F5F6">Bill　/　非商业学习、教学与研究</text>
+  <text x="34" y="140" font-size="19" fill="#08695F" font-weight="bold">01　访谈追问</text>
+  <text x="227" y="140" font-size="20" fill="#17374B">最少和最多各几张？正好到上限时能不能交？</text>
+  <path d="M34 164 H966" stroke="#CEDDE0"/>
+  <text x="34" y="201" font-size="19" fill="#08695F" font-weight="bold">02　功能规格</text>
+  <text x="227" y="201" font-size="20" fill="#17374B">课堂主持人确认，每次可交 1 至 3 张，张数必须是整数。</text>
+  <path d="M34 225 H966" stroke="#CEDDE0"/>
+  <text x="34" y="267" font-size="19" fill="#08695F" font-weight="bold">03　测试设计</text>
+  <text x="227" y="267" font-size="20" fill="#17374B">正好 3 张应接收，多一张就应提示越界。两条都要测。</text>
+  <rect x="35" y="291" width="110" height="85" rx="7" fill="#F9E4D6"/>
+  <text x="90" y="325" text-anchor="middle" font-size="21" font-weight="bold" fill="#913718">0 张</text>
+  <text x="90" y="357" text-anchor="middle" font-size="16" fill="#913718">应提示越界</text>
+  <rect x="152" y="291" width="110" height="85" rx="7" fill="#D2EFE6"/>
+  <text x="207" y="325" text-anchor="middle" font-size="21" font-weight="bold" fill="#07594C">1 张</text>
+  <text x="207" y="357" text-anchor="middle" font-size="16" fill="#07594C">应接收</text>
+  <rect x="269" y="291" width="110" height="85" rx="7" fill="#D2EFE6"/>
+  <text x="324" y="325" text-anchor="middle" font-size="21" font-weight="bold" fill="#07594C">2 张</text>
+  <text x="324" y="357" text-anchor="middle" font-size="16" fill="#07594C">应接收</text>
+  <rect x="386" y="291" width="110" height="85" rx="7" fill="#D2EFE6"/>
+  <text x="441" y="325" text-anchor="middle" font-size="21" font-weight="bold" fill="#07594C">3 张</text>
+  <text x="441" y="357" text-anchor="middle" font-size="16" fill="#07594C">应接收</text>
+  <rect x="503" y="291" width="110" height="85" rx="7" fill="#F9E4D6"/>
+  <text x="558" y="325" text-anchor="middle" font-size="21" font-weight="bold" fill="#913718">4 张</text>
+  <text x="558" y="357" text-anchor="middle" font-size="16" fill="#913718">应提示越界</text>
+  <rect x="620" y="291" width="110" height="85" rx="7" fill="#E0EAF3"/>
+  <text x="675" y="325" text-anchor="middle" font-size="21" font-weight="bold" fill="#294862">空白</text>
+  <text x="675" y="357" text-anchor="middle" font-size="16" fill="#294862">应提示填整数</text>
+  <rect x="737" y="291" width="110" height="85" rx="7" fill="#E0EAF3"/>
+  <text x="792" y="325" text-anchor="middle" font-size="21" font-weight="bold" fill="#294862">1.5 张</text>
+  <text x="792" y="357" text-anchor="middle" font-size="16" fill="#294862">应提示填整数</text>
+  <rect x="854" y="291" width="110" height="85" rx="7" fill="#E0EAF3"/>
+  <text x="909" y="325" text-anchor="middle" font-size="21" font-weight="bold" fill="#294862">文字</text>
+  <text x="909" y="357" text-anchor="middle" font-size="16" fill="#294862">应提示填整数</text>
+  <text x="35" y="412" font-size="16" fill="#3B5869">8 条都是预期结果，尚未执行。每条用例可按来源编号查回课堂原话。</text>
+</svg>

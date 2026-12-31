@@ -1,0 +1,18 @@
+{
+  "id": "R1",
+  "revision": "V1",
+  "topic": "每次提交练习卡的张数",
+  "respondent": "课堂主持人",
+  "notes": [
+    {
+      "id": "S1",
+      "quote": "学员提交练习卡，按张计，一次别交太多。",
+      "confirmed": true,
+      "answers": {
+        "actor": "学员",
+        "action": "提交练习卡",
+        "unit": "张"
+      }
+    }
+  ]
+}
