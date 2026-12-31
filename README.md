@@ -1,12 +1,31 @@
 # SAP AI Engineering Kit · Bill 的 SAP 咨询练习
 
+这里有两组练习，能帮你回答 SAP 咨询现场常见的两个问题。**流程图里的这条线从哪来？报表里的这个数为什么多了一个？**
+
+| 从哪开始 | 能动手做什么 |
+| --- | --- |
+| [调研纪要与流程图](examples/output/review.drawio) | 按本页下方的示例，把三行纪要整理成有原文依据的可编辑泳道图 |
+| [报表排查与变更验收](examples/counting/README.md) | 用两张虚构练习卡，查清为什么数出 3，保留原稿并验证修改 |
+
+**原作者 Bill**　仅供个人非商业学习、非商业教学和非商业研究。收费咨询、公司内部业务使用及转售等用途须事先取得书面授权。详见[许可](LICENSE)。
+
+## 报表多算了一张卡，怎么查？
+
+同一张练习卡写了两行。先弄明白要数行还是数卡，再决定是否要改。下面三个 Skill 可以独立使用。只读本地虚构文本，不连接 SAP。
+
+1. [sap-readonly-analysis · 只读排查](skills/sap-readonly-analysis/SKILL.md)　找到哪一行决定结果，举一个能区分两种口径的例子。
+2. [sap-abap-maintenance · 提出改法](skills/sap-abap-maintenance/SKILL.md)　确认按卡计数后，只修改一处表达式，保留原稿。
+3. [change-acceptance-review · 对照验收](skills/change-acceptance-review/SKILL.md)　核对修改前后数字，检查旧版确认和测试场景有没有丢失。
+
+[60 秒跑完计数练习，查看 Bill 的思路与工具对比](examples/counting/README.md)。这里的 ABAP 只用于讲解，脚本做离线模拟，未在 SAP 中执行。
+
+## 调研纪要怎么变成流程图？
+
 **开完 SAP 调研会，怎么把纪要画成一张能改、也能说清每条线从哪来的流程图？**
 
 这两个 Skill 分两步帮你练习。先把谁做什么、做完交给谁、哪些事没问清楚整理出来。再画成能在 draw.io 里修改的泳道图。有人问“这一步为什么要退回”，沿着线上的编号就能找到原话。
 
 [可编辑示例](examples/output/review.drawio) · [三行练习纪要](examples/notes.txt) · [流程模型](examples/process.json) · [非商业许可](LICENSE)
-
-**原作者 Bill**　仅供个人非商业学习、非商业教学和非商业研究。收费咨询、公司内部业务使用及转售等用途须事先取得书面授权。
 
 ## 先看一次退回
 
@@ -62,7 +81,7 @@ python -B skills/ai-drawio/scripts/render_model.py examples/process.json example
 
 [draw.io 官方绘图 Skill](https://github.com/jgraph/drawio-mcp/blob/498802db996139712fc9579eab3adc0f1c38b5a9/plugins/codex/drawio/skills/drawio/SKILL.md) 已经支持通过 Mermaid 或 XML 制作可编辑图。这里多做的一步是把 **SAP 调研里的每次交接和原话连起来**。脚本逐行核对引用，找不到依据编号、分支条件重复或存在阻塞问题就停止。
 
-## 公开版的范围
+## 流程图练习的范围
 
 - 适合小型单页练习，最多 4 条泳道、16 个节点。只有开始、活动、判断和结束四种节点。排不下、找不到清晰走线时会报错，保留原模型供复核。
 - 不含真实项目材料、企业模板、私有排版库、自动分页或 SAP 连接。示例仅说明方法，不代表顾问已经确认、客户已经签字或系统已经验证。
@@ -71,7 +90,7 @@ python -B skills/ai-drawio/scripts/render_model.py examples/process.json example
 
 ## License and attribution
 
-**Bill · Source available for non-commercial use only.** Two SAP consulting practice skills turn fictional notes into an evidence-linked model and an editable draw.io diagram. The Python tools check a prepared model and render it offline. Paid consulting, internal business use and resale require prior written permission.
+**Bill · Source available for non-commercial use only.** Five SAP consulting practice skills cover workshop notes, editable diagrams, offline report analysis, a proposed ABAP change and acceptance review. Paid consulting, internal business use and resale require prior written permission.
 
 本次发布的 Skill、示例、测试和新增说明采用 [Bill 非商业使用许可](LICENSE)。原发布检查工具及根目录的 `.gitignore` 适用 [MIT 许可](scripts/LICENSE)。旧版已经授予的 MIT 权利保持不变。可通过 [Issues](https://github.com/huangbaichuan665-ship-it/sap-ai-engineering-kit/issues) 询问授权，请勿附上任何公司资料。
 

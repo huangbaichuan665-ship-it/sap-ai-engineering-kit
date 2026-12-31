@@ -1,0 +1,3 @@
+[
+  {"id":"R1","source":"Lesson 1","rule":"Count cards once","tests":["empty","separate"],"confirmed":false}
+]

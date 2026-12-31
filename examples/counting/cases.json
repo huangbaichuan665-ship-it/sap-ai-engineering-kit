@@ -1,0 +1,10 @@
+{
+  "id": "R1",
+  "source": "Lesson 1",
+  "rule": "count_distinct_cards",
+  "cases": [
+    {"id": "empty", "rows": [], "expected": 0},
+    {"id": "separate", "rows": ["A", "B"], "expected": 2},
+    {"id": "repeat", "rows": ["A", "A", "B"], "expected": 2}
+  ]
+}
