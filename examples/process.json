@@ -1,0 +1,34 @@
+{
+  "schema": "sap-process/public-1",
+  "title": "练习卡审核与退回",
+  "revision": 1,
+  "mode": "unspecified",
+  "status": "ready_for_draft",
+  "sources": [
+    {"id": "S1", "line": 1, "quote": "申请人在 SAP 提交练习卡，交给复核人判断是否通过。"},
+    {"id": "S2", "line": 2, "quote": "复核人选择通过，练习结束。"},
+    {"id": "S3", "line": 3, "quote": "复核人选择退回，申请人修改并重新提交，交回原复核人判断是否通过。"}
+  ],
+  "lanes": [
+    {"id": "L1", "label": "申请人", "refs": ["S1", "S3"]},
+    {"id": "L2", "label": "复核人", "refs": ["S1", "S2", "S3"]}
+  ],
+  "steps": [
+    {"id": "START", "kind": "start", "lane": "L1", "label": "开始", "system": null, "refs": ["S1"]},
+    {"id": "010", "kind": "activity", "lane": "L1", "label": "提交练习卡", "system": "SAP", "refs": ["S1"]},
+    {"id": "020", "kind": "decision", "lane": "L2", "label": "是否通过？", "system": null, "refs": ["S1", "S2", "S3"]},
+    {"id": "030", "kind": "activity", "lane": "L1", "label": "修改并重新提交", "system": null, "refs": ["S3"]},
+    {"id": "END", "kind": "end", "lane": "L2", "label": "结束", "system": null, "refs": ["S2"]}
+  ],
+  "flows": [
+    {"id": "F1", "from": "START", "to": "010", "label": null, "refs": ["S1"]},
+    {"id": "F2", "from": "010", "to": "020", "label": null, "refs": ["S1"]},
+    {"id": "F3", "from": "020", "to": "END", "label": "通过", "refs": ["S2"]},
+    {"id": "F4", "from": "020", "to": "030", "label": "退回", "refs": ["S3"]},
+    {"id": "F5", "from": "030", "to": "020", "label": null, "refs": ["S3"]}
+  ],
+  "questions": [
+    {"id": "Q1", "severity": "nonblocking", "text": "复核和修改分别在哪个系统完成？", "affects": ["020", "030"]}
+  ],
+  "proposals": []
+}

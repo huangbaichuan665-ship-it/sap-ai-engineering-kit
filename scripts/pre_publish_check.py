@@ -103,7 +103,7 @@ def load_denylist(path: pathlib.Path) -> list[tuple[str, re.Pattern[str]]]:
 def check_skill_frontmatter_and_links(skill_md: pathlib.Path) -> list[Finding]:
     """检查 SKILL.md 的 YAML Frontmatter 与相对路径链接是否断链。"""
     findings: list[Finding] = []
-    text = skill_md.read_text(encoding="utf-8", errors="replace")
+    text = skill_md.read_text(encoding="utf-8-sig", errors="replace")
     if not text.startswith("---\n") and not text.startswith("---\r\n"):
         findings.append(Finding("ERROR", "SKILL_FRONTMATTER", str(skill_md), 1, "Missing YAML frontmatter ('---')"))
     else:

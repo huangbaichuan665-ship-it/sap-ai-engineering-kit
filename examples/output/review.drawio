@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile>
+  <diagram id="workshop" name="练习卡审核与退回">
+    <mxGraphModel page="1" pageWidth="840" pageHeight="808" grid="1" gridSize="10" pageScale="1" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" vertex="1" value="练习卡审核与退回" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=26;fontStyle=1;fontColor=#132F49;spacing=0;html=0;whiteSpace=wrap;fontFamily=Arial;">
+          <mxGeometry x="20" y="10" width="600" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="status" parent="1" vertex="1" value="草稿 · v1" style="text;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=15;fontStyle=1;fontColor=#006B64;spacing=0;html=0;whiteSpace=wrap;fontFamily=Arial;">
+          <mxGeometry x="630" y="10" width="190" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-L1" parent="1" vertex="1" value="申请人" style="swimlane;horizontal=1;startSize=50;collapsible=0;recursiveResize=0;fillColor=#132F49;swimlaneFillColor=#F3F7FA;strokeColor=#CBD9E3;fontColor=#FFFFFF;fontStyle=1;fontSize=20;html=0;whiteSpace=wrap;fontFamily=Arial;">
+          <mxGeometry x="20" y="80" width="400" height="660" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-L2" parent="1" vertex="1" value="复核人" style="swimlane;horizontal=1;startSize=50;collapsible=0;recursiveResize=0;fillColor=#006B64;swimlaneFillColor=#F0F8F7;strokeColor=#CBD9E3;fontColor=#FFFFFF;fontStyle=1;fontSize=20;html=0;whiteSpace=wrap;fontFamily=Arial;">
+          <mxGeometry x="420" y="80" width="400" height="660" as="geometry" />
+        </mxCell>
+        <mxCell id="step-START" parent="lane-L1" vertex="1" value="开始" style="rounded=1;absoluteArcSize=1;arcSize=40;strokeColor=#132F49;strokeWidth=2;fillColor=#132F49;fontColor=#FFFFFF;fontSize=17;fontStyle=1;html=0;whiteSpace=wrap;fontFamily=Arial;">
+          <mxGeometry x="130" y="80" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="step-010" parent="lane-L1" vertex="1" value="010 · SAP&#10;提交练习卡" style="rounded=1;absoluteArcSize=1;arcSize=20;strokeColor=#174F9A;strokeWidth=2;fillColor=#FFFFFF;fontColor=#132F49;fontSize=17;fontStyle=1;html=0;whiteSpace=wrap;fontFamily=Arial;">
+          <mxGeometry x="70" y="180" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="step-020" parent="lane-L2" vertex="1" value="020&#10;是否通过？" style="rhombus;strokeColor=#9A4908;strokeWidth=2;fillColor=#FFF5DF;fontColor=#132F49;fontSize=17;fontStyle=1;html=0;whiteSpace=wrap;fontFamily=Arial;">
+          <mxGeometry x="80" y="320" width="240" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="step-030" parent="lane-L1" vertex="1" value="030&#10;修改并重新提交" style="rounded=1;absoluteArcSize=1;arcSize=20;strokeColor=#006B64;strokeWidth=2;fillColor=#FFFFFF;fontColor=#132F49;fontSize=17;fontStyle=1;html=0;whiteSpace=wrap;fontFamily=Arial;">
+          <mxGeometry x="70" y="500" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="step-END" parent="lane-L2" vertex="1" value="结束" style="rounded=1;absoluteArcSize=1;arcSize=40;strokeColor=#132F49;strokeWidth=2;fillColor=#132F49;fontColor=#FFFFFF;fontSize=17;fontStyle=1;html=0;whiteSpace=wrap;fontFamily=Arial;">
+          <mxGeometry x="130" y="520" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-F1" edge="1" parent="lane-L1" source="step-START" target="step-010" style="html=0;edgeStyle=none;noEdgeStyle=1;strokeWidth=2;strokeColor=#132F49;endArrow=block;endFill=1;labelBackgroundColor=#FFFFFF;fontColor=#132F49;fontSize=15;fontStyle=1;rounded=0;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;" value="S1">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-F2" edge="1" parent="1" source="step-010" target="step-020" style="html=0;edgeStyle=none;noEdgeStyle=1;strokeWidth=2;strokeColor=#132F49;endArrow=block;endFill=1;labelBackgroundColor=#FFFFFF;fontColor=#132F49;fontSize=15;fontStyle=1;rounded=0;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;" value="S1">
+          <mxGeometry relative="1" x="-0.027027" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-F3" edge="1" parent="lane-L2" source="step-020" target="step-END" style="html=0;edgeStyle=none;noEdgeStyle=1;strokeWidth=2;strokeColor=#132F49;endArrow=block;endFill=1;labelBackgroundColor=#FFFFFF;fontColor=#132F49;fontSize=15;fontStyle=1;rounded=0;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;" value="通过 · S2">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-F4" edge="1" parent="1" source="step-020" target="step-030" style="html=0;edgeStyle=none;noEdgeStyle=1;strokeWidth=2;strokeColor=#132F49;endArrow=block;endFill=1;labelBackgroundColor=#FFFFFF;fontColor=#132F49;fontSize=15;fontStyle=1;rounded=0;exitX=0.0;exitY=0.5;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;" value="退回 · S3">
+          <mxGeometry relative="1" x="0.0" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-F5" edge="1" parent="1" source="step-030" target="step-020" style="html=0;edgeStyle=none;noEdgeStyle=1;strokeWidth=2;strokeColor=#9A4908;endArrow=block;endFill=1;labelBackgroundColor=#FFFFFF;fontColor=#9A4908;fontSize=15;fontStyle=1;rounded=0;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=1.0;entryY=0.5;entryPerimeter=0;" value="S3">
+          <mxGeometry relative="1" x="0.0" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="710" />
+              <mxPoint x="790" y="710" />
+              <mxPoint x="790" y="460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="question-Q1" parent="1" vertex="1" value="Q1   复核和修改分别在哪个系统完成？" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=17;fontStyle=1;fontColor=#9A4908;spacing=0;html=0;whiteSpace=wrap;fontFamily=Arial;">
+          <mxGeometry x="20" y="748" width="800" height="44" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
